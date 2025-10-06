@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oraciones Impersonales en Español</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for better readability and aesthetics */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue-gray background */
+            color: #334155; /* Darker text for contrast */
+        }
+        .container {
+            max-width: 900px;
+        }
+        .section-title {
+            border-bottom: 2px solid #cbd5e1; /* Light gray border */
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        .exercise-card {
+            background-color: #ffffff;
+            border: 1px solid #e2e8f0; /* Light border */
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .correct-feedback {
+            color: #10b981; /* Green for correct */
+        }
+        .incorrect-feedback {
+            color: #ef4444; /* Red for incorrect */
+        }
+        input[type="text"], select {
+            border: 1px solid #d1d5db;
+            padding: 0.5rem 0.75rem;
+            border-radius: 0.375rem;
+            width: 100%;
+            max-width: 300px;
+        }
+        button {
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-8">
+    <div class="container mx-auto bg-white p-6 sm:p-10 rounded-xl shadow-lg">
+        <h1 class="text-3xl sm:text-4xl font-bold text-center text-indigo-700 mb-8">Oraciones Impersonales en Español</h1>
+
+        <!-- 1. Impersonales con “hay” -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-semibold section-title text-indigo-600 mb-6">1. Impersonales con "hay" (del verbo "haber")</h2>
+            <p class="mb-4 text-gray-700">
+                We use "hay" (and its other verb forms like "hubo", "habrá", "ha habido", etc.) to indicate the existence of something or someone, without specifying a subject performing the action. It is always used in the third person singular, even if what "hay" is plural!
+            </p>
+            <h3 class="text-xl font-medium text-gray-800 mb-3">Ejemplos:</h3>
+            <ul class="list-disc list-inside mb-6 pl-4 text-gray-700">
+                <li><strong class="text-indigo-500">Hay</strong> muchos libros en la biblioteca. (There are many books in the library.)</li>
+                <li>Anoche <strong class="text-indigo-500">hubo</strong> una tormenta fuerte. (Last night there was a strong storm.)</li>
+                <li>Mañana <strong class="text-indigo-500">habrá</strong> un concierto en el parque. (Tomorrow there will be a concert in the park.)</li>
+                <li>Últimamente <strong class="text-indigo-500">ha habido</strong> pocos turistas en la ciudad. (Lately there have been few tourists in the city.)</li>
+            </ul>
+
+            <div class="exercise-card p-6 rounded-lg mb-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Ejercicio 1: Completa con la forma correcta de "haber"</h3>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">1. En mi barrio ____ una panadería nueva.</p>
+                    <input type="text" id="ej1_q1" class="p-2 border rounded-md" placeholder="">
+                    <p id="ej1_q1_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">2. Ayer ____ un accidente en la carretera.</p>
+                    <input type="text" id="ej1_q2" class="p-2 border rounded-md" placeholder="">
+                    <p id="ej1_q2_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">3. ¿____ mañana suficiente comida para todos?</p>
+                    <input type="text" id="ej1_q3" class="p-2 border rounded-md" placeholder="">
+                    <p id="ej1_q3_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="checkExercise1()" class="bg-blue-500 text-white px-6 py-2 rounded-md hover:bg-blue-600 font-semibold">Comprobar</button>
+                    <button onclick="resetExercise1()" class="bg-gray-300 text-gray-800 px-6 py-2 rounded-md hover:bg-gray-400 font-semibold">Reiniciar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Impersonales con “se” -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-semibold section-title text-indigo-600 mb-6">2. Impersonales con "se"</h2>
+            <p class="mb-4 text-gray-700">
+                The impersonal "se" is used to talk about general actions where the subject is not important or is not specified. It is very common in signs, advertisements, or to describe customs. The verb is always in the third person singular or plural.
+            </p>
+            <h3 class="text-xl font-medium text-gray-800 mb-3">Ejemplos:</h3>
+            <ul class="list-disc list-inside mb-6 pl-4 text-gray-700">
+                <li>En este restaurante <strong class="text-indigo-500">se</strong> come muy bien. (In this restaurant, one eats very well / people eat very well.)</li>
+                <li><strong class="text-indigo-500">Se</strong> necesita experiencia para este puesto. (Experience is needed for this position.)</li>
+                <li>En invierno <strong class="text-indigo-500">se</strong> usan abrigos. (In winter, coats are used.)</li>
+                <li><strong class="text-indigo-500">Se</strong> dice que el nuevo director es muy estricto. (It is said that the new director is very strict.)</li>
+            </ul>
+
+            <div class="exercise-card p-6 rounded-lg mb-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Ejercicio 2: Transforma las oraciones a impersonal con "se"</h3>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">1. La gente vende artesanías aquí. → Aquí ____ artesanías.</p>
+                    <input type="text" id="ej2_q1" class="p-2 border rounded-md" placeholder="">
+                    <p id="ej2_q1_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">2. No permiten perros en el parque. → No ____ perros en el parque.</p>
+                    <input type="text" id="ej2_q2" class="p-2 border rounded-md" placeholder="">
+                    <p id="ej2_q2_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">3. La gente vive tranquilamente en el campo. → ____ tranquilamente en el campo.</p>
+                    <input type="text" id="ej2_q3" class="p-2 border rounded-md" placeholder="">
+                    <p id="ej2_q3_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="checkExercise2()" class="bg-blue-500 text-white px-6 py-2 rounded-md hover:bg-blue-600 font-semibold">Comprobar</button>
+                    <button onclick="resetExercise2()" class="bg-gray-300 text-gray-800 px-6 py-2 rounded-md hover:bg-gray-400 font-semibold">Reiniciar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Impersonales con “uno” -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-semibold section-title text-indigo-600 mb-6">3. Impersonales con "uno"</h2>
+            <p class="mb-4 text-gray-700">
+                The pronoun "uno" is used to refer to a person in general, to "people" or even to "you" in a more formal or generalized way. It's like saying "one" or "you" in English when you're not referring to a specific person. The verb is always in the third person singular.
+            </p>
+            <h3 class="text-xl font-medium text-gray-800 mb-3">Ejemplos:</h3>
+            <ul class="list-disc list-inside mb-6 pl-4 text-gray-700">
+                <li><strong class="text-indigo-500">Uno</strong> debe ser prudente al conducir. (One should be careful when driving.)</li>
+                <li>Cuando <strong class="text-indigo-500">uno</strong> está de vacaciones, se relaja mucho. (When one is on vacation, one relaxes a lot.)</li>
+                <li><strong class="text-indigo-500">Uno</strong> aprende de los errores. (One learns from mistakes.)</li>
+                <li>Si <strong class="text-indigo-500">uno</strong> quiere progresar, tiene que esforzarse. (If one wants to progress, one has to make an effort.)</li>
+            </ul>
+
+            <div class="exercise-card p-6 rounded-lg mb-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Ejercicio 3: Completa con "uno" y compara con "se"</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div>
+                        <h4 class="text-lg font-medium text-gray-700 mb-3">Completa con "uno":</h4>
+                        <div class="mb-4">
+                            <p class="mb-2 text-gray-700">1. Cuando ____ viaja, conoce nuevas culturas.</p>
+                            <input type="text" id="ej3_q1" class="p-2 border rounded-md" placeholder="">
+                            <p id="ej3_q1_feedback" class="mt-1 text-sm"></p>
+                        </div>
+                        <div class="mb-4">
+                            <p class="mb-2 text-gray-700">2. Si ____ es honesto, siempre le irá bien.</p>
+                            <input type="text" id="ej3_q2" class="p-2 border rounded-md" placeholder="">
+                            <p id="ej3_q2_feedback" class="mt-1 text-sm"></p>
+                        </div>
+                        <div class="mb-4">
+                            <p class="mb-2 text-gray-700">3. ____ no puede juzgar a los demás sin conocerlos.</p>
+                            <input type="text" id="ej3_q3" class="p-2 border rounded-md" placeholder="">
+                            <p id="ej3_q3_feedback" class="mt-1 text-sm"></p>
+                        </div>
+                        <div class="flex flex-col sm:flex-row gap-4">
+                            <button onclick="checkExercise3()" class="bg-blue-500 text-white px-6 py-2 rounded-md hover:bg-blue-600 font-semibold">Comprobar</button>
+                            <button onclick="resetExercise3()" class="bg-gray-300 text-gray-800 px-6 py-2 rounded-md hover:bg-gray-400 font-semibold">Reiniciar</button>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-medium text-gray-700 mb-3">Cómo se diría con "se":</h4>
+                        <ul class="list-disc list-inside pl-4 text-gray-700">
+                            <li class="mb-2">1. Cuando <strong class="text-indigo-500">se viaja</strong>, <strong class="text-indigo-500">se conocen</strong> nuevas culturas.</li>
+                            <li class="mb-2">2. Si <strong class="text-indigo-500">se es</strong> honesto, siempre le/nos irá bien.</li>
+                            <li class="mb-2">3. No <strong class="text-indigo-500">se puede</strong> juzgar a los demás sin conocerlos.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Impersonales con verbos meteorológicos -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-semibold section-title text-indigo-600 mb-6">4. Impersonales con verbos meteorológicos</h2>
+            <p class="mb-4 text-gray-700">
+                Verbs that describe natural phenomena (lluvia, nieve, trueno, relámpago, etc.) are inherently impersonal. They are always conjugated in the third person singular because they do not have a subject performing the action.
+            </p>
+            <h3 class="text-xl font-medium text-gray-800 mb-3">Ejemplos:</h3>
+            <ul class="list-disc list-inside mb-6 pl-4 text-gray-700">
+                <li>En invierno <strong class="text-indigo-500">nieva</strong> mucho en la sierra. (In winter, it snows a lot in the mountains.)</li>
+                <li>Ayer por la tarde <strong class="text-indigo-500">granizó</strong> fuertemente. (Yesterday afternoon, it hailed heavily.)</li>
+                <li>Parece que <strong class="text-indigo-500">está lloviendo</strong> a cántaros. (It seems like it's raining cats and dogs.)</li>
+                <li>Durante la tormenta, <strong class="text-indigo-500">relampagueó</strong> sin parar. (During the storm, it was lightning non-stop.)</li>
+            </ul>
+
+            <div class="exercise-card p-6 rounded-lg mb-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Ejercicio 4: Elige el verbo meteorológico correcto</h3>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">1. En verano, por las tardes, a menudo ____ en esta región. (In summer, in the afternoons, it often rains in this region.)</p>
+                    <select id="ej4_q1" class="p-2 border rounded-md">
+                        <option value="">Selecciona</option>
+                        <option value="llueve">llueve</option>
+                        <option value="nieva">nieva</option>
+                        <option value="truena">truena</option>
+                    </select>
+                    <p id="ej4_q1_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">2. ¡Qué frío! ____ en la cima de la montaña. (How cold! It snows on the top of the mountain.)</p>
+                    <select id="ej4_q2" class="p-2 border rounded-md">
+                        <option value="">Selecciona</option>
+                        <option value="llueve">llueve</option>
+                        <option value="nieva">nieva</option>
+                        <option value="hace calor">hace calor</option>
+                    </select>
+                    <p id="ej4_q2_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">3. Anoche ____ mucho, no pude dormir por el ruido. (Last night it thundered a lot, I couldn't sleep because of the noise.)</p>
+                    <select id="ej4_q3" class="p-2 border rounded-md">
+                        <option value="">Selecciona</option>
+                        <option value="granizó">granizó</option>
+                        <option value="lloviznó">lloviznó</option>
+                        <option value="tronó">tronó</option>
+                    </select>
+                    <p id="ej4_q3_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="checkExercise4()" class="bg-blue-500 text-white px-6 py-2 rounded-md hover:bg-blue-600 font-semibold">Comprobar</button>
+                    <button onclick="resetExercise4()" class="bg-gray-300 text-gray-800 px-6 py-2 rounded-md hover:bg-gray-400 font-semibold">Reiniciar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Impersonales con “hay que” / “es necesario” / “se debe” / “se tiene que” -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-semibold section-title text-indigo-600 mb-6">5. Impersonales de obligación (hay que / es necesario / se debe / se tiene que)</h2>
+            <p class="mb-4 text-gray-700">
+                These expressions are used to indicate a general obligation or necessity, without specifying who should perform the action. They are very useful for giving instructions or advice applicable to anyone. They are always followed by an infinitive.
+            </p>
+            <h3 class="text-xl font-medium text-gray-800 mb-3">Ejemplos:</h3>
+            <ul class="list-disc list-inside mb-6 pl-4 text-gray-700">
+                <li><strong class="text-indigo-500">Hay que</strong> leer las instrucciones antes de usar el aparato. (One has to read the instructions before using the device.)</li>
+                <li><strong class="text-indigo-500">Es necesario</strong> reciclar para proteger el medio ambiente. (It is necessary to recycle to protect the environment.)</li>
+                <li><strong class="text-indigo-500">Se debe</strong> llegar temprano para conseguir buen sitio. (One must arrive early to get a good spot.)</li>
+                <li><strong class="text-indigo-500">Se tiene que</strong> pagar la entrada antes de pasar. (One has to pay the entrance fee before entering.)</li>
+            </ul>
+
+            <div class="exercise-card p-6 rounded-lg mb-6">
+                <h3 class="text-xl font-semibold text-gray-800 mb-4">Ejercicio 5: Elige una expresión de obligación (todas son válidas)</h3>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">1. Para aprender un idioma, ____ practicar a diario.</p>
+                    <select id="ej5_q1" class="p-2 border rounded-md">
+                        <option value="">Selecciona</option>
+                        <option value="hay que">hay que</option>
+                        <option value="es necesario">es necesario</option>
+                        <option value="se debe">se debe</option>
+                        <option value="se tiene que">se tiene que</option>
+                    </select>
+                    <p id="ej5_q1_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">2. ____ ser paciente con los niños.</p>
+                    <select id="ej5_q2" class="p-2 border rounded-md">
+                        <option value="">Selecciona</option>
+                        <option value="hay que">hay que</option>
+                        <option value="es necesario">es necesario</option>
+                        <option value="se debe">se debe</option>
+                        <option value="se tiene que">se tiene que</option>
+                    </select>
+                    <p id="ej5_q2_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="mb-4">
+                    <p class="mb-2 text-gray-700">3. ____ seguir las reglas del juego.</p>
+                    <select id="ej5_q3" class="p-2 border rounded-md">
+                        <option value="">Selecciona</option>
+                        <option value="hay que">hay que</option>
+                        <option value="es necesario">es necesario</option>
+                        <option value="se debe">se debe</option>
+                        <option value="se tiene que">se tiene que</option>
+                    </select>
+                    <p id="ej5_q3_feedback" class="mt-1 text-sm"></p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button onclick="checkExercise5()" class="bg-blue-500 text-white px-6 py-2 rounded-md hover:bg-blue-600 font-semibold">Comprobar</button>
+                    <button onclick="resetExercise5()" class="bg-gray-300 text-gray-800 px-6 py-2 rounded-md hover:bg-gray-400 font-semibold">Reiniciar</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Oraciones Comparativas: "Es/Está" vs "Se" -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-semibold section-title text-indigo-600 mb-6">6. Oraciones Comparativas: "Es" vs "Se"</h2>
+            <p class="mb-4 text-gray-700">
+                A veces, puedes expresar ideas similares usando estructuras con "es" (del verbo ser) o con el "se" impersonal. Sin embargo, hay una diferencia clave:
+            </p>
+            <ul class="list-disc list-inside mb-6 pl-4 text-gray-700">
+                <li>Usamos <strong class="text-indigo-500">"Es" + adjetivo </strong> para describir una cualidad o estado de algo. </li>
+
+<li>Usamos <strong class="text-indigo-500">"Está + participio pasado </strong> para indicar que algo ya está en un cierto estado.</li>
+
+                <li>Usamos <strong class="text-indigo-500">"Se" + verbo</strong> para describir una acción general o una necesidad, donde el sujeto no es importante o es indeterminado.</li>
+            </ul>
+            <h3 class="text-xl font-medium text-gray-800 mb-3">Ejemplos:</h3>
+            <ul class="list-disc list-inside mb-6 pl-4 text-gray-700">
+                <li><strong class="text-indigo-500">Se prohíbe</strong> el uso de teléfonos en esta zona. (The use of phones is prohibited in this area - emphasizes the action of prohibiting.)</li>
+                <li><strong class="text-indigo-500">Está prohibido</strong> el uso de teléfonos en esta zona. (The use of phones is prohibited in this area - emphasizes the state of being prohibited.)</li>
+                <br>
+                <li><strong class="text-indigo-500">Es importante</strong> donar sangre. (It is important to donate blood - emphasizes the quality/importance.)</li>
+                <li><strong class="text-indigo-500">Se necesitan</strong> donantes de sangre. (Blood donors are needed - emphasizes the action/necessity of needing donors.)</li>
+            </ul>
+        </section>
+
+        <p class="text-center text-lg text-gray-600 mt-10">
+            
+        </p>
+    </div>
+
+    <script>
+        // Helper function to normalize text for comparison
+        function normalizeText(text) {
+            return text.toLowerCase().trim().replace(/\s+/g, ' ');
+        }
+
+        // Exercise 1: Impersonales con "hay"
+        function checkExercise1() {
+            const answers = {
+                'ej1_q1': 'hay',
+                'ej1_q2': 'hubo',
+                'ej1_q3': 'habrá'
+            };
+            for (const key in answers) {
+                const input = document.getElementById(key);
+                const feedback = document.getElementById(key + '_feedback');
+                if (normalizeText(input.value) === answers[key]) {
+                    feedback.textContent = '¡Correcto!';
+                    feedback.className = 'mt-1 text-sm correct-feedback';
+                } else {
+                    feedback.textContent = `Incorrecto. La respuesta correcta es "${answers[key]}".`;
+                    feedback.className = 'mt-1 text-sm incorrect-feedback';
+                }
+            }
+        }
+
+        function resetExercise1() {
+            document.getElementById('ej1_q1').value = '';
+            document.getElementById('ej1_q2').value = '';
+            document.getElementById('ej1_q3').value = '';
+            document.getElementById('ej1_q1_feedback').textContent = '';
+            document.getElementById('ej1_q2_feedback').textContent = '';
+            document.getElementById('ej1_q3_feedback').textContent = '';
+        }
+
+        // Exercise 2: Impersonales con "se"
+        function checkExercise2() {
+            const answers = {
+                'ej2_q1': 'se venden',
+                'ej2_q2': 'se permiten',
+                'ej2_q3': 'se vive'
+            };
+            for (const key in answers) {
+                const input = document.getElementById(key);
+                const feedback = document.getElementById(key + '_feedback');
+                if (normalizeText(input.value) === answers[key]) {
+                    feedback.textContent = '¡Correcto!';
+                    feedback.className = 'mt-1 text-sm correct-feedback';
+                } else {
+                    feedback.textContent = `Incorrecto. La respuesta correcta es "${answers[key]}".`;
+                    feedback.className = 'mt-1 text-sm incorrect-feedback';
+                }
+            }
+        }
+
+        function resetExercise2() {
+            document.getElementById('ej2_q1').value = '';
+            document.getElementById('ej2_q2').value = '';
+            document.getElementById('ej2_q3').value = '';
+            document.getElementById('ej2_q1_feedback').textContent = '';
+            document.getElementById('ej2_q2_feedback').textContent = '';
+            document.getElementById('ej2_q3_feedback').textContent = '';
+        }
+
+        // Exercise 3: Impersonales con "uno"
+        function checkExercise3() {
+            const answers = {
+                'ej3_q1': 'uno',
+                'ej3_q2': 'uno', // Changed from 'una' to 'uno'
+                'ej3_q3': 'uno'
+            };
+            for (const key in answers) {
+                const input = document.getElementById(key);
+                const feedback = document.getElementById(key + '_feedback');
+                if (normalizeText(input.value) === answers[key]) {
+                    feedback.textContent = '¡Correcto!';
+                    feedback.className = 'mt-1 text-sm correct-feedback';
+                } else {
+                    feedback.textContent = `Incorrecto. La respuesta correcta es "${answers[key]}".`;
+                    feedback.className = 'mt-1 text-sm incorrect-feedback';
+                }
+            }
+        }
+
+        function resetExercise3() {
+            document.getElementById('ej3_q1').value = '';
+            document.getElementById('ej3_q2').value = '';
+            document.getElementById('ej3_q3').value = '';
+            document.getElementById('ej3_q1_feedback').textContent = '';
+            document.getElementById('ej3_q2_feedback').textContent = '';
+            document.getElementById('ej3_q3_feedback').textContent = '';
+        }
+
+        // Exercise 4: Impersonales con verbos meteorológicos
+        function checkExercise4() {
+            const answers = {
+                'ej4_q1': 'llueve',
+                'ej4_q2': 'nieva',
+                'ej4_q3': 'tronó'
+            };
+            for (const key in answers) {
+                const select = document.getElementById(key);
+                const feedback = document.getElementById(key + '_feedback');
+                if (normalizeText(select.value) === answers[key]) {
+                    feedback.textContent = '¡Correcto!';
+                    feedback.className = 'mt-1 text-sm correct-feedback';
+                } else {
+                    feedback.textContent = `Incorrecto. La respuesta correcta es "${answers[key]}".`;
+                    feedback.className = 'mt-1 text-sm incorrect-feedback';
+                }
+            }
+        }
+
+        function resetExercise4() {
+            document.getElementById('ej4_q1').value = '';
+            document.getElementById('ej4_q2').value = '';
+            document.getElementById('ej4_q3').value = '';
+            document.getElementById('ej4_q1_feedback').textContent = '';
+            document.getElementById('ej4_q2_feedback').textContent = '';
+            document.getElementById('ej4_q3_feedback').textContent = '';
+        }
+
+        // Exercise 5: Impersonales de obligación (all options are valid)
+        function checkExercise5() {
+            const validOptions = ['hay que', 'es necesario', 'se debe', 'se tiene que'];
+            const questions = ['ej5_q1', 'ej5_q2', 'ej5_q3'];
+
+            questions.forEach(key => {
+                const select = document.getElementById(key);
+                const feedback = document.getElementById(key + '_feedback');
+                if (validOptions.includes(normalizeText(select.value))) {
+                    feedback.textContent = '¡Correcto! Esta es una opción válida.';
+                    feedback.className = 'mt-1 text-sm correct-feedback';
+                } else {
+                    feedback.textContent = `Incorrecto. Por favor, selecciona una de las opciones válidas.`;
+                    feedback.className = 'mt-1 text-sm incorrect-feedback';
+                }
+            });
+        }
+
+        function resetExercise5() {
+            document.getElementById('ej5_q1').value = '';
+            document.getElementById('ej5_q2').value = '';
+            document.getElementById('ej5_q3').value = '';
+            document.getElementById('ej5_q1_feedback').textContent = '';
+            document.getElementById('ej5_q2_feedback').textContent = '';
+            document.getElementById('ej5_q3_feedback').textContent = '';
+        }
+    </script>
+</body>
+</html>
